@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
-<WebUIModel csempeMod="MENU" id="NAV_J43" info="Felhasználói engedélyes elszámolása" mainDocumentId="NAV_J43" major="2" minor="11" mukodesiMod="NORMAL" name="NAV_J43" templateType="single" tipus="ADATSZOLGALTATAS" webDefaultLength="4" webInfo="Felhasználói engedélyes elszámolása" webName="NAV_J43" webOnell="false">
+<WebUIModel csempeMod="MENU" id="NAV_J43" info="Felhasználói engedélyes elszámolása" mainDocumentId="NAV_J43" major="2" minor="12" mukodesiMod="NORMAL" name="NAV_J43" templateType="single" tipus="ADATSZOLGALTATAS" webDefaultLength="4" webInfo="Felhasználói engedélyes elszámolása" webName="NAV_J43" webOnell="false">
     <Form id="NAV_J43" name="NAV_J43" webDefaultLength="4" webInfo="Felhasználói engedélyes elszámolása" webName="NAV_J43">
         <Assistants>
             <AssistantItem id="ROOT_ASSISTANTITEM" leaf="false" name="Mezők hozzáadása" pos="0"/>
@@ -9871,900 +9871,897 @@
         </Menu>
         <Message id="1" msgLevel="warning">
             <CalcId>156</CalcId>
-            <Msg>Csak havi adatszolgáltatás esetén tölthető! (Hibakód=&lt;156&gt;)</Msg>
+            <CalcId>125</CalcId>
+            <Msg>[Nyitókészlet] A Nyitókészlet főmenü csak akkor tölthető, ha az adatszolgáltatás típusa havi! (Hibakód=&lt;M060&gt;)</Msg>
         </Message>
         <Message id="2" msgLevel="warning">
             <CalcId>157</CalcId>
-            <Msg>Csak havi adatszolgáltatás esetén tölthető! (Hibakód=&lt;157&gt;)</Msg>
+            <CalcId>126</CalcId>
+            <Msg>[Növekedés] A Növekedés főmenü csak akkor tölthető, ha az adatszolgáltatás típusa havi! (Hibakód=&lt;M061&gt;)</Msg>
         </Message>
         <Message id="3" msgLevel="warning">
             <CalcId>158</CalcId>
-            <Msg>Csak havi adatszolgáltatás esetén tölthető! (Hibakód=&lt;158&gt;)</Msg>
+            <CalcId>127</CalcId>
+            <Msg>[Csökkenés] A Csökkenés főmenü csak akkor tölthető, ha az adatszolgáltatás típusa havi! (Hibakód=&lt;M062&gt;)</Msg>
         </Message>
         <Message id="4" msgLevel="warning">
             <CalcId>159</CalcId>
-            <Msg>Csak havi adatszolgáltatás esetén tölthető! (Hibakód=&lt;159&gt;)</Msg>
+            <CalcId>128</CalcId>
+            <Msg>[Zárókészlet] A Zárókészlet főmenü csak akkor tölthető, ha az adatszolgáltatás típusa havi! (Hibakód=&lt;M063&gt;)</Msg>
         </Message>
         <Message id="5" msgLevel="warning">
             <CalcId>160</CalcId>
-            <Msg>Csak éves elszámolás esetén tölthető! (Hibakód=&lt;160&gt;)</Msg>
+            <CalcId>124</CalcId>
+            <Msg>[Éves elszámolás adatai] Az Éves elszámolás adatai főmenü csak akkor tölthető, ha az adatszolgáltatás típusa éves elszámolás! (Hibakód=&lt;M064&gt;)</Msg>
         </Message>
         <Message id="6" msgLevel="fatalerror">
-            <CalcId>101000</CalcId>
+            <CalcId>20</CalcId>
             <Msg>[Azonosító adatok/Bejelentés-azonosítás] Időszakként kizárólag egy teljes hónap adható meg!  (Hibakód=&lt;M001&gt;)</Msg>
         </Message>
         <Message id="7" msgLevel="fatalerror">
-            <CalcId>101001</CalcId>
+            <CalcId>21</CalcId>
             <Msg>[Azonosító adatok/Bejelentés-azonosítás] Hiánypótlás és Javítás együtt nem jelölhető!  (Hibakód=&lt;M002&gt;)</Msg>
         </Message>
         <Message id="8" msgLevel="fatalerror">
-            <CalcId>101002</CalcId>
+            <CalcId>22</CalcId>
             <Msg>[Azonosító adatok/Bejelentés-azonosítás] Hiánypótlás vagy Javítás jelölésekor a Hivatkozott ügyszám megadása kötelező!  (Hibakód=&lt;M003&gt;)</Msg>
         </Message>
         <Message id="9" msgLevel="fatalerror">
-            <CalcId>101003</CalcId>
+            <CalcId>23</CalcId>
             <Msg>[Azonosító adatok/Bejelentés-azonosítás] A Hivatkozott ügyszám megadásakor Javítás vagy Hiánypótlás jelölése kötelező!  (Hibakód=&lt;M004&gt;)</Msg>
         </Message>
         <Message id="10" msgLevel="fatalerror">
-            <CalcId>101004</CalcId>
-            <CalcId>101005</CalcId>
-            <CalcId>101006</CalcId>
-            <CalcId>101007</CalcId>
-            <CalcId>101008</CalcId>
-            <CalcId>101009</CalcId>
-            <CalcId>101010</CalcId>
-            <CalcId>101011</CalcId>
-            <CalcId>101012</CalcId>
-            <CalcId>101013</CalcId>
-            <CalcId>101014</CalcId>
-            <CalcId>101015</CalcId>
-            <CalcId>101016</CalcId>
-            <CalcId>101017</CalcId>
-            <CalcId>101018</CalcId>
-            <CalcId>101019</CalcId>
-            <CalcId>101020</CalcId>
-            <CalcId>101021</CalcId>
-            <CalcId>101022</CalcId>
-            <CalcId>101023</CalcId>
-            <CalcId>101024</CalcId>
-            <CalcId>101025</CalcId>
-            <CalcId>101026</CalcId>
-            <CalcId>101027</CalcId>
-            <CalcId>101028</CalcId>
-            <CalcId>101029</CalcId>
-            <CalcId>101030</CalcId>
-            <CalcId>101031</CalcId>
-            <CalcId>101032</CalcId>
-            <CalcId>101033</CalcId>
-            <CalcId>101034</CalcId>
-            <CalcId>101035</CalcId>
-            <CalcId>101036</CalcId>
-            <CalcId>101037</CalcId>
+            <CalcId>100001</CalcId>
+            <CalcId>100002</CalcId>
+            <CalcId>100003</CalcId>
+            <CalcId>100004</CalcId>
+            <CalcId>100005</CalcId>
+            <CalcId>100006</CalcId>
+            <CalcId>100007</CalcId>
+            <CalcId>100008</CalcId>
+            <CalcId>100009</CalcId>
+            <CalcId>100010</CalcId>
+            <CalcId>100011</CalcId>
+            <CalcId>100012</CalcId>
+            <CalcId>100013</CalcId>
+            <CalcId>100014</CalcId>
+            <CalcId>100015</CalcId>
+            <CalcId>100016</CalcId>
+            <CalcId>100017</CalcId>
+            <CalcId>100018</CalcId>
+            <CalcId>100019</CalcId>
+            <CalcId>100020</CalcId>
+            <CalcId>100021</CalcId>
+            <CalcId>100022</CalcId>
+            <CalcId>100023</CalcId>
+            <CalcId>100024</CalcId>
+            <CalcId>100025</CalcId>
+            <CalcId>100026</CalcId>
+            <CalcId>100027</CalcId>
+            <CalcId>100028</CalcId>
+            <CalcId>100029</CalcId>
+            <CalcId>100030</CalcId>
+            <CalcId>100031</CalcId>
+            <CalcId>100032</CalcId>
+            <CalcId>100033</CalcId>
+            <CalcId>100034</CalcId>
             <Msg>[Nyitókészlet/Nyitókészlet] Hiányosan kitöltött sor!  (Hibakód=&lt;M020&gt;)</Msg>
         </Message>
         <Message id="11" msgLevel="fatalerror">
-            <CalcId>101038</CalcId>
-            <CalcId>101039</CalcId>
-            <CalcId>101040</CalcId>
-            <CalcId>101041</CalcId>
-            <CalcId>101042</CalcId>
-            <CalcId>101043</CalcId>
-            <CalcId>101044</CalcId>
-            <CalcId>101045</CalcId>
-            <CalcId>101046</CalcId>
-            <CalcId>101047</CalcId>
-            <CalcId>101048</CalcId>
-            <CalcId>101049</CalcId>
-            <CalcId>101050</CalcId>
-            <CalcId>101051</CalcId>
-            <CalcId>101052</CalcId>
-            <CalcId>101053</CalcId>
-            <CalcId>101054</CalcId>
-            <CalcId>101055</CalcId>
-            <CalcId>101056</CalcId>
-            <CalcId>101057</CalcId>
-            <CalcId>101058</CalcId>
-            <CalcId>101059</CalcId>
-            <CalcId>101060</CalcId>
-            <CalcId>101061</CalcId>
-            <CalcId>101062</CalcId>
-            <CalcId>101063</CalcId>
-            <CalcId>101064</CalcId>
-            <CalcId>101065</CalcId>
-            <CalcId>101066</CalcId>
-            <CalcId>101067</CalcId>
-            <CalcId>101068</CalcId>
-            <CalcId>101069</CalcId>
-            <CalcId>101070</CalcId>
-            <CalcId>101071</CalcId>
+            <CalcId>100035</CalcId>
+            <CalcId>100036</CalcId>
+            <CalcId>100037</CalcId>
+            <CalcId>100038</CalcId>
+            <CalcId>100039</CalcId>
+            <CalcId>100040</CalcId>
+            <CalcId>100041</CalcId>
+            <CalcId>100042</CalcId>
+            <CalcId>100043</CalcId>
+            <CalcId>100044</CalcId>
+            <CalcId>100045</CalcId>
+            <CalcId>100046</CalcId>
+            <CalcId>100047</CalcId>
+            <CalcId>100048</CalcId>
+            <CalcId>100049</CalcId>
+            <CalcId>100050</CalcId>
+            <CalcId>100051</CalcId>
+            <CalcId>100052</CalcId>
+            <CalcId>100053</CalcId>
+            <CalcId>100054</CalcId>
+            <CalcId>100055</CalcId>
+            <CalcId>100056</CalcId>
+            <CalcId>100057</CalcId>
+            <CalcId>100058</CalcId>
+            <CalcId>100059</CalcId>
+            <CalcId>100060</CalcId>
+            <CalcId>100061</CalcId>
+            <CalcId>100062</CalcId>
+            <CalcId>100063</CalcId>
+            <CalcId>100064</CalcId>
+            <CalcId>100065</CalcId>
+            <CalcId>100066</CalcId>
+            <CalcId>100067</CalcId>
+            <CalcId>100068</CalcId>
             <Msg>[Nyitókészlet/Nyitókészlet] Kiszerelt terméknél a Kiszerelési egység megadása kötelező!  (Hibakód=&lt;M021&gt;)</Msg>
         </Message>
         <Message id="12" msgLevel="fatalerror">
-            <CalcId>101072</CalcId>
-            <CalcId>101073</CalcId>
-            <CalcId>101074</CalcId>
-            <CalcId>101075</CalcId>
-            <CalcId>101076</CalcId>
-            <CalcId>101077</CalcId>
-            <CalcId>101078</CalcId>
-            <CalcId>101079</CalcId>
-            <CalcId>101080</CalcId>
-            <CalcId>101081</CalcId>
-            <CalcId>101082</CalcId>
-            <CalcId>101083</CalcId>
-            <CalcId>101084</CalcId>
-            <CalcId>101085</CalcId>
-            <CalcId>101086</CalcId>
-            <CalcId>101087</CalcId>
-            <CalcId>101088</CalcId>
-            <CalcId>101089</CalcId>
-            <CalcId>101090</CalcId>
-            <CalcId>101091</CalcId>
-            <CalcId>101092</CalcId>
-            <CalcId>101093</CalcId>
+            <CalcId>100069</CalcId>
+            <CalcId>100070</CalcId>
+            <CalcId>100071</CalcId>
+            <CalcId>100072</CalcId>
+            <CalcId>100073</CalcId>
+            <CalcId>100074</CalcId>
+            <CalcId>100075</CalcId>
+            <CalcId>100076</CalcId>
+            <CalcId>100077</CalcId>
+            <CalcId>100078</CalcId>
+            <CalcId>100079</CalcId>
+            <CalcId>100080</CalcId>
+            <CalcId>100081</CalcId>
+            <CalcId>100082</CalcId>
+            <CalcId>100083</CalcId>
+            <CalcId>100084</CalcId>
+            <CalcId>100085</CalcId>
+            <CalcId>100086</CalcId>
+            <CalcId>100087</CalcId>
+            <CalcId>100088</CalcId>
+            <CalcId>100089</CalcId>
+            <CalcId>100090</CalcId>
             <Msg>[Növekedés/Növekedés] Hiányosan kitöltött sor!  (Hibakód=&lt;M025&gt;)</Msg>
         </Message>
         <Message id="13" msgLevel="fatalerror">
-            <CalcId>101094</CalcId>
-            <CalcId>101095</CalcId>
-            <CalcId>101096</CalcId>
-            <CalcId>101097</CalcId>
-            <CalcId>101098</CalcId>
-            <CalcId>101099</CalcId>
-            <CalcId>101100</CalcId>
-            <CalcId>101101</CalcId>
-            <CalcId>101102</CalcId>
-            <CalcId>101103</CalcId>
-            <CalcId>101104</CalcId>
-            <CalcId>101105</CalcId>
-            <CalcId>101106</CalcId>
-            <CalcId>101107</CalcId>
-            <CalcId>101108</CalcId>
-            <CalcId>101109</CalcId>
-            <CalcId>101110</CalcId>
-            <CalcId>101111</CalcId>
-            <CalcId>101112</CalcId>
-            <CalcId>101113</CalcId>
-            <CalcId>101114</CalcId>
-            <CalcId>101115</CalcId>
+            <CalcId>100091</CalcId>
+            <CalcId>100092</CalcId>
+            <CalcId>100093</CalcId>
+            <CalcId>100094</CalcId>
+            <CalcId>100095</CalcId>
+            <CalcId>100096</CalcId>
+            <CalcId>100097</CalcId>
+            <CalcId>100098</CalcId>
+            <CalcId>100099</CalcId>
+            <CalcId>100100</CalcId>
+            <CalcId>100101</CalcId>
+            <CalcId>100102</CalcId>
+            <CalcId>100103</CalcId>
+            <CalcId>100104</CalcId>
+            <CalcId>100105</CalcId>
+            <CalcId>100106</CalcId>
+            <CalcId>100107</CalcId>
+            <CalcId>100108</CalcId>
+            <CalcId>100109</CalcId>
+            <CalcId>100110</CalcId>
+            <CalcId>100111</CalcId>
+            <CalcId>100112</CalcId>
             <Msg>[Növekedés/Növekedés] Kiszerelt terméknél a Kiszerelési egység megadása kötelező!  (Hibakód=&lt;M026&gt;)</Msg>
         </Message>
         <Message id="14" msgLevel="fatalerror">
-            <CalcId>101116</CalcId>
-            <CalcId>101117</CalcId>
-            <CalcId>101118</CalcId>
-            <CalcId>101119</CalcId>
-            <CalcId>101120</CalcId>
-            <CalcId>101121</CalcId>
-            <CalcId>101122</CalcId>
-            <CalcId>101123</CalcId>
-            <CalcId>101124</CalcId>
-            <CalcId>101125</CalcId>
-            <CalcId>101126</CalcId>
-            <CalcId>101127</CalcId>
-            <CalcId>101128</CalcId>
-            <CalcId>101129</CalcId>
-            <CalcId>101130</CalcId>
-            <CalcId>101131</CalcId>
-            <CalcId>101132</CalcId>
-            <CalcId>101133</CalcId>
-            <CalcId>101134</CalcId>
-            <CalcId>101135</CalcId>
-            <CalcId>101136</CalcId>
-            <CalcId>101137</CalcId>
+            <CalcId>100113</CalcId>
+            <CalcId>100114</CalcId>
+            <CalcId>100115</CalcId>
+            <CalcId>100116</CalcId>
+            <CalcId>100117</CalcId>
+            <CalcId>100118</CalcId>
+            <CalcId>100119</CalcId>
+            <CalcId>100120</CalcId>
+            <CalcId>100121</CalcId>
+            <CalcId>100122</CalcId>
+            <CalcId>100123</CalcId>
+            <CalcId>100124</CalcId>
+            <CalcId>100125</CalcId>
+            <CalcId>100126</CalcId>
+            <CalcId>100127</CalcId>
+            <CalcId>100128</CalcId>
+            <CalcId>100129</CalcId>
+            <CalcId>100130</CalcId>
+            <CalcId>100131</CalcId>
+            <CalcId>100132</CalcId>
+            <CalcId>100133</CalcId>
+            <CalcId>100134</CalcId>
             <Msg>[Csökkenés/Csökkenés] Hiányosan kitöltött sor!  (Hibakód=&lt;M035&gt;)</Msg>
         </Message>
         <Message id="15" msgLevel="fatalerror">
-            <CalcId>101138</CalcId>
-            <CalcId>101139</CalcId>
-            <CalcId>101140</CalcId>
-            <CalcId>101141</CalcId>
-            <CalcId>101142</CalcId>
-            <CalcId>101143</CalcId>
-            <CalcId>101144</CalcId>
-            <CalcId>101145</CalcId>
-            <CalcId>101146</CalcId>
-            <CalcId>101147</CalcId>
-            <CalcId>101148</CalcId>
-            <CalcId>101149</CalcId>
-            <CalcId>101150</CalcId>
-            <CalcId>101151</CalcId>
-            <CalcId>101152</CalcId>
-            <CalcId>101153</CalcId>
-            <CalcId>101154</CalcId>
-            <CalcId>101155</CalcId>
-            <CalcId>101156</CalcId>
-            <CalcId>101157</CalcId>
-            <CalcId>101158</CalcId>
-            <CalcId>101159</CalcId>
+            <CalcId>100135</CalcId>
+            <CalcId>100136</CalcId>
+            <CalcId>100137</CalcId>
+            <CalcId>100138</CalcId>
+            <CalcId>100139</CalcId>
+            <CalcId>100140</CalcId>
+            <CalcId>100141</CalcId>
+            <CalcId>100142</CalcId>
+            <CalcId>100143</CalcId>
+            <CalcId>100144</CalcId>
+            <CalcId>100145</CalcId>
+            <CalcId>100146</CalcId>
+            <CalcId>100147</CalcId>
+            <CalcId>100148</CalcId>
+            <CalcId>100149</CalcId>
+            <CalcId>100150</CalcId>
+            <CalcId>100151</CalcId>
+            <CalcId>100152</CalcId>
+            <CalcId>100153</CalcId>
+            <CalcId>100154</CalcId>
+            <CalcId>100155</CalcId>
+            <CalcId>100156</CalcId>
             <Msg>[Csökkenés/Csökkenés] Kiszerelt terméknél a Kiszerelési egység megadása kötelező!  (Hibakód=&lt;M036&gt;)</Msg>
         </Message>
         <Message id="16" msgLevel="fatalerror">
-            <CalcId>101160</CalcId>
-            <CalcId>101161</CalcId>
-            <CalcId>101162</CalcId>
-            <CalcId>101163</CalcId>
-            <CalcId>101164</CalcId>
-            <CalcId>101165</CalcId>
-            <CalcId>101166</CalcId>
-            <CalcId>101167</CalcId>
-            <CalcId>101168</CalcId>
-            <CalcId>101169</CalcId>
-            <CalcId>101170</CalcId>
-            <CalcId>101171</CalcId>
-            <CalcId>101172</CalcId>
-            <CalcId>101173</CalcId>
-            <CalcId>101174</CalcId>
-            <CalcId>101175</CalcId>
-            <CalcId>101176</CalcId>
-            <CalcId>101177</CalcId>
-            <CalcId>101178</CalcId>
-            <CalcId>101179</CalcId>
-            <CalcId>101180</CalcId>
-            <CalcId>101181</CalcId>
-            <CalcId>101182</CalcId>
-            <CalcId>101183</CalcId>
-            <CalcId>101184</CalcId>
-            <CalcId>101185</CalcId>
-            <CalcId>101186</CalcId>
-            <CalcId>101187</CalcId>
-            <CalcId>101188</CalcId>
-            <CalcId>101189</CalcId>
-            <CalcId>101190</CalcId>
-            <CalcId>101191</CalcId>
-            <CalcId>101192</CalcId>
-            <CalcId>101193</CalcId>
+            <CalcId>100157</CalcId>
+            <CalcId>100158</CalcId>
+            <CalcId>100159</CalcId>
+            <CalcId>100160</CalcId>
+            <CalcId>100161</CalcId>
+            <CalcId>100162</CalcId>
+            <CalcId>100163</CalcId>
+            <CalcId>100164</CalcId>
+            <CalcId>100165</CalcId>
+            <CalcId>100166</CalcId>
+            <CalcId>100167</CalcId>
+            <CalcId>100168</CalcId>
+            <CalcId>100169</CalcId>
+            <CalcId>100170</CalcId>
+            <CalcId>100171</CalcId>
+            <CalcId>100172</CalcId>
+            <CalcId>100173</CalcId>
+            <CalcId>100174</CalcId>
+            <CalcId>100175</CalcId>
+            <CalcId>100176</CalcId>
+            <CalcId>100177</CalcId>
+            <CalcId>100178</CalcId>
+            <CalcId>100179</CalcId>
+            <CalcId>100180</CalcId>
+            <CalcId>100181</CalcId>
+            <CalcId>100182</CalcId>
+            <CalcId>100183</CalcId>
+            <CalcId>100184</CalcId>
+            <CalcId>100185</CalcId>
+            <CalcId>100186</CalcId>
+            <CalcId>100187</CalcId>
+            <CalcId>100188</CalcId>
+            <CalcId>100189</CalcId>
+            <CalcId>100190</CalcId>
             <Msg>[Zárókészlet/Zárókészlet] Hiányosan kitöltött sor!  (Hibakód=&lt;M050&gt;)</Msg>
         </Message>
         <Message id="17" msgLevel="fatalerror">
-            <CalcId>101194</CalcId>
-            <CalcId>101195</CalcId>
-            <CalcId>101196</CalcId>
-            <CalcId>101197</CalcId>
-            <CalcId>101198</CalcId>
-            <CalcId>101199</CalcId>
-            <CalcId>101200</CalcId>
-            <CalcId>101201</CalcId>
-            <CalcId>101202</CalcId>
-            <CalcId>101203</CalcId>
-            <CalcId>101204</CalcId>
-            <CalcId>101205</CalcId>
-            <CalcId>101206</CalcId>
-            <CalcId>101207</CalcId>
-            <CalcId>101208</CalcId>
-            <CalcId>101209</CalcId>
-            <CalcId>101210</CalcId>
-            <CalcId>101211</CalcId>
-            <CalcId>101212</CalcId>
-            <CalcId>101213</CalcId>
-            <CalcId>101214</CalcId>
-            <CalcId>101215</CalcId>
-            <CalcId>101216</CalcId>
-            <CalcId>101217</CalcId>
-            <CalcId>101218</CalcId>
-            <CalcId>101219</CalcId>
-            <CalcId>101220</CalcId>
-            <CalcId>101221</CalcId>
-            <CalcId>101222</CalcId>
-            <CalcId>101223</CalcId>
-            <CalcId>101224</CalcId>
-            <CalcId>101225</CalcId>
-            <CalcId>101226</CalcId>
-            <CalcId>101227</CalcId>
+            <CalcId>100191</CalcId>
+            <CalcId>100192</CalcId>
+            <CalcId>100193</CalcId>
+            <CalcId>100194</CalcId>
+            <CalcId>100195</CalcId>
+            <CalcId>100196</CalcId>
+            <CalcId>100197</CalcId>
+            <CalcId>100198</CalcId>
+            <CalcId>100199</CalcId>
+            <CalcId>100200</CalcId>
+            <CalcId>100201</CalcId>
+            <CalcId>100202</CalcId>
+            <CalcId>100203</CalcId>
+            <CalcId>100204</CalcId>
+            <CalcId>100205</CalcId>
+            <CalcId>100206</CalcId>
+            <CalcId>100207</CalcId>
+            <CalcId>100208</CalcId>
+            <CalcId>100209</CalcId>
+            <CalcId>100210</CalcId>
+            <CalcId>100211</CalcId>
+            <CalcId>100212</CalcId>
+            <CalcId>100213</CalcId>
+            <CalcId>100214</CalcId>
+            <CalcId>100215</CalcId>
+            <CalcId>100216</CalcId>
+            <CalcId>100217</CalcId>
+            <CalcId>100218</CalcId>
+            <CalcId>100219</CalcId>
+            <CalcId>100220</CalcId>
+            <CalcId>100221</CalcId>
+            <CalcId>100222</CalcId>
+            <CalcId>100223</CalcId>
+            <CalcId>100224</CalcId>
             <Msg>[Zárókészlet/Zárókészlet] Kiszerelt terméknél a Kiszerelési egység megadása kötelező!  (Hibakód=&lt;M051&gt;)</Msg>
         </Message>
         <Message id="18" msgLevel="fatalerror">
-            <CalcId>101228</CalcId>
+            <CalcId>50</CalcId>
             <Msg>[Azonosító adatok/Bejelentés-azonosítás] Hiánypótlás jelölésekor a Hivatkozott ügyszám rovatot is ki kell tölteni!  (Hibakód=&lt;M005&gt;)</Msg>
         </Message>
         <Message id="19" msgLevel="fatalerror">
-            <CalcId>101229</CalcId>
+            <CalcId>51</CalcId>
             <Msg>[Azonosító adatok/Bejelentés-azonosítás] Javítás jelölésekor a Hivatkozott ügyszám rovatot is ki kell tölteni!  (Hibakód=&lt;M006&gt;)</Msg>
         </Message>
         <Message id="20" msgLevel="fatalerror">
-            <CalcId>101230</CalcId>
+            <CalcId>52</CalcId>
             <Msg>[Azonosító adatok/Bejelentés-azonosítás] Ha kitöltötte a Hivatkozott ügyszám rovatot, akkor a Hiánypótlást vagy a Javítást jelölnie kell!  (Hibakód=&lt;M007&gt;)</Msg>
         </Message>
         <Message id="21" msgLevel="fatalerror">
-            <CalcId>101231</CalcId>
+            <CalcId>53</CalcId>
             <Msg>[Azonosító adatok/Bejelentés-azonosítás] Ha a Hiánypótlást jelölte, akkor a Javítást nem jelölheti!  (Hibakód=&lt;M008&gt;)</Msg>
         </Message>
         <Message id="22" msgLevel="fatalerror">
-            <CalcId>101232</CalcId>
+            <CalcId>54</CalcId>
             <Msg>[Azonosító adatok/Bejelentés-azonosítás] Ha a Javítást jelölte, akkor a Hiánypótlást nem jelölheti!  (Hibakód=&lt;M009&gt;)</Msg>
         </Message>
         <Message id="23" msgLevel="fatalerror">
-            <CalcId>101233</CalcId>
+            <CalcId>55</CalcId>
             <Msg>[Azonosító adatok/Bejelentés-azonosítás] Az Időszak kezdő dátuma nem lehet későbbi, mint a befejezés dátuma!  (Hibakód=&lt;M010&gt;)</Msg>
         </Message>
         <Message id="24" msgLevel="fatalerror">
-            <CalcId>101234</CalcId>
-            <CalcId>101235</CalcId>
-            <CalcId>101236</CalcId>
-            <CalcId>101237</CalcId>
-            <CalcId>101238</CalcId>
-            <CalcId>101239</CalcId>
-            <CalcId>101240</CalcId>
-            <CalcId>101241</CalcId>
-            <CalcId>101242</CalcId>
-            <CalcId>101243</CalcId>
-            <CalcId>101244</CalcId>
-            <CalcId>101245</CalcId>
-            <CalcId>101246</CalcId>
-            <CalcId>101247</CalcId>
-            <CalcId>101248</CalcId>
-            <CalcId>101249</CalcId>
-            <CalcId>101250</CalcId>
-            <CalcId>101251</CalcId>
-            <CalcId>101252</CalcId>
-            <CalcId>101253</CalcId>
-            <CalcId>101254</CalcId>
-            <CalcId>101255</CalcId>
-            <CalcId>101256</CalcId>
-            <CalcId>101257</CalcId>
-            <CalcId>101258</CalcId>
-            <CalcId>101259</CalcId>
-            <CalcId>101260</CalcId>
-            <CalcId>101261</CalcId>
-            <CalcId>101262</CalcId>
-            <CalcId>101263</CalcId>
-            <CalcId>101264</CalcId>
-            <CalcId>101265</CalcId>
-            <CalcId>101266</CalcId>
-            <CalcId>101267</CalcId>
+            <CalcId>100225</CalcId>
+            <CalcId>100226</CalcId>
+            <CalcId>100227</CalcId>
+            <CalcId>100228</CalcId>
+            <CalcId>100229</CalcId>
+            <CalcId>100230</CalcId>
+            <CalcId>100231</CalcId>
+            <CalcId>100232</CalcId>
+            <CalcId>100233</CalcId>
+            <CalcId>100234</CalcId>
+            <CalcId>100235</CalcId>
+            <CalcId>100236</CalcId>
+            <CalcId>100237</CalcId>
+            <CalcId>100238</CalcId>
+            <CalcId>100239</CalcId>
+            <CalcId>100240</CalcId>
+            <CalcId>100241</CalcId>
+            <CalcId>100242</CalcId>
+            <CalcId>100243</CalcId>
+            <CalcId>100244</CalcId>
+            <CalcId>100245</CalcId>
+            <CalcId>100246</CalcId>
+            <CalcId>100247</CalcId>
+            <CalcId>100248</CalcId>
+            <CalcId>100249</CalcId>
+            <CalcId>100250</CalcId>
+            <CalcId>100251</CalcId>
+            <CalcId>100252</CalcId>
+            <CalcId>100253</CalcId>
+            <CalcId>100254</CalcId>
+            <CalcId>100255</CalcId>
+            <CalcId>100256</CalcId>
+            <CalcId>100257</CalcId>
+            <CalcId>100258</CalcId>
             <Msg>[Nyitókészlet/Nyitókészlet] Lédig terméknél a Kiszerelési egység nem tölthető!  (Hibakód=&lt;M022&gt;)</Msg>
         </Message>
         <Message id="25" msgLevel="fatalerror">
-            <CalcId>101268</CalcId>
-            <CalcId>101269</CalcId>
-            <CalcId>101270</CalcId>
-            <CalcId>101271</CalcId>
-            <CalcId>101272</CalcId>
-            <CalcId>101273</CalcId>
-            <CalcId>101274</CalcId>
-            <CalcId>101275</CalcId>
-            <CalcId>101276</CalcId>
-            <CalcId>101277</CalcId>
-            <CalcId>101278</CalcId>
-            <CalcId>101279</CalcId>
-            <CalcId>101280</CalcId>
-            <CalcId>101281</CalcId>
-            <CalcId>101282</CalcId>
-            <CalcId>101283</CalcId>
-            <CalcId>101284</CalcId>
-            <CalcId>101285</CalcId>
-            <CalcId>101286</CalcId>
-            <CalcId>101287</CalcId>
-            <CalcId>101288</CalcId>
-            <CalcId>101289</CalcId>
+            <CalcId>100259</CalcId>
+            <CalcId>100260</CalcId>
+            <CalcId>100261</CalcId>
+            <CalcId>100262</CalcId>
+            <CalcId>100263</CalcId>
+            <CalcId>100264</CalcId>
+            <CalcId>100265</CalcId>
+            <CalcId>100266</CalcId>
+            <CalcId>100267</CalcId>
+            <CalcId>100268</CalcId>
+            <CalcId>100269</CalcId>
+            <CalcId>100270</CalcId>
+            <CalcId>100271</CalcId>
+            <CalcId>100272</CalcId>
+            <CalcId>100273</CalcId>
+            <CalcId>100274</CalcId>
+            <CalcId>100275</CalcId>
+            <CalcId>100276</CalcId>
+            <CalcId>100277</CalcId>
+            <CalcId>100278</CalcId>
+            <CalcId>100279</CalcId>
+            <CalcId>100280</CalcId>
             <Msg>[Növekedés/Növekedés] Lédig terméknél a Kiszerelési egység nem tölthető!  (Hibakód=&lt;M027&gt;)</Msg>
         </Message>
         <Message id="26" msgLevel="fatalerror">
-            <CalcId>101290</CalcId>
-            <CalcId>101291</CalcId>
-            <CalcId>101292</CalcId>
-            <CalcId>101293</CalcId>
-            <CalcId>101294</CalcId>
-            <CalcId>101295</CalcId>
-            <CalcId>101296</CalcId>
-            <CalcId>101297</CalcId>
-            <CalcId>101298</CalcId>
-            <CalcId>101299</CalcId>
-            <CalcId>101300</CalcId>
-            <CalcId>101301</CalcId>
-            <CalcId>101302</CalcId>
-            <CalcId>101303</CalcId>
-            <CalcId>101304</CalcId>
-            <CalcId>101305</CalcId>
-            <CalcId>101306</CalcId>
-            <CalcId>101307</CalcId>
-            <CalcId>101308</CalcId>
-            <CalcId>101309</CalcId>
-            <CalcId>101310</CalcId>
-            <CalcId>101311</CalcId>
+            <CalcId>100281</CalcId>
+            <CalcId>100282</CalcId>
+            <CalcId>100283</CalcId>
+            <CalcId>100284</CalcId>
+            <CalcId>100285</CalcId>
+            <CalcId>100286</CalcId>
+            <CalcId>100287</CalcId>
+            <CalcId>100288</CalcId>
+            <CalcId>100289</CalcId>
+            <CalcId>100290</CalcId>
+            <CalcId>100291</CalcId>
+            <CalcId>100292</CalcId>
+            <CalcId>100293</CalcId>
+            <CalcId>100294</CalcId>
+            <CalcId>100295</CalcId>
+            <CalcId>100296</CalcId>
+            <CalcId>100297</CalcId>
+            <CalcId>100298</CalcId>
+            <CalcId>100299</CalcId>
+            <CalcId>100300</CalcId>
+            <CalcId>100301</CalcId>
+            <CalcId>100302</CalcId>
             <Msg>[Csökkenés/Csökkenés] Lédig terméknél a Kiszerelési egység nem tölthető!  (Hibakód=&lt;M037&gt;)</Msg>
         </Message>
         <Message id="27" msgLevel="fatalerror">
-            <CalcId>101312</CalcId>
-            <CalcId>101313</CalcId>
-            <CalcId>101314</CalcId>
-            <CalcId>101315</CalcId>
-            <CalcId>101316</CalcId>
-            <CalcId>101317</CalcId>
-            <CalcId>101318</CalcId>
-            <CalcId>101319</CalcId>
-            <CalcId>101320</CalcId>
-            <CalcId>101321</CalcId>
-            <CalcId>101322</CalcId>
-            <CalcId>101323</CalcId>
-            <CalcId>101324</CalcId>
-            <CalcId>101325</CalcId>
-            <CalcId>101326</CalcId>
-            <CalcId>101327</CalcId>
-            <CalcId>101328</CalcId>
-            <CalcId>101329</CalcId>
-            <CalcId>101330</CalcId>
-            <CalcId>101331</CalcId>
-            <CalcId>101332</CalcId>
-            <CalcId>101333</CalcId>
-            <CalcId>101334</CalcId>
-            <CalcId>101335</CalcId>
-            <CalcId>101336</CalcId>
-            <CalcId>101337</CalcId>
-            <CalcId>101338</CalcId>
-            <CalcId>101339</CalcId>
-            <CalcId>101340</CalcId>
-            <CalcId>101341</CalcId>
-            <CalcId>101342</CalcId>
-            <CalcId>101343</CalcId>
-            <CalcId>101344</CalcId>
-            <CalcId>101345</CalcId>
+            <CalcId>100303</CalcId>
+            <CalcId>100304</CalcId>
+            <CalcId>100305</CalcId>
+            <CalcId>100306</CalcId>
+            <CalcId>100307</CalcId>
+            <CalcId>100308</CalcId>
+            <CalcId>100309</CalcId>
+            <CalcId>100310</CalcId>
+            <CalcId>100311</CalcId>
+            <CalcId>100312</CalcId>
+            <CalcId>100313</CalcId>
+            <CalcId>100314</CalcId>
+            <CalcId>100315</CalcId>
+            <CalcId>100316</CalcId>
+            <CalcId>100317</CalcId>
+            <CalcId>100318</CalcId>
+            <CalcId>100319</CalcId>
+            <CalcId>100320</CalcId>
+            <CalcId>100321</CalcId>
+            <CalcId>100322</CalcId>
+            <CalcId>100323</CalcId>
+            <CalcId>100324</CalcId>
+            <CalcId>100325</CalcId>
+            <CalcId>100326</CalcId>
+            <CalcId>100327</CalcId>
+            <CalcId>100328</CalcId>
+            <CalcId>100329</CalcId>
+            <CalcId>100330</CalcId>
+            <CalcId>100331</CalcId>
+            <CalcId>100332</CalcId>
+            <CalcId>100333</CalcId>
+            <CalcId>100334</CalcId>
+            <CalcId>100335</CalcId>
+            <CalcId>100336</CalcId>
             <Msg>[Zárókészlet/Zárókészlet] Lédig terméknél a Kiszerelési egység nem tölthető!  (Hibakód=&lt;M052&gt;)</Msg>
         </Message>
         <Message id="28" msgLevel="fatalerror">
-            <CalcId>101346</CalcId>
-            <CalcId>101347</CalcId>
-            <CalcId>101348</CalcId>
-            <CalcId>101349</CalcId>
-            <CalcId>101350</CalcId>
-            <CalcId>101351</CalcId>
-            <CalcId>101352</CalcId>
-            <CalcId>101353</CalcId>
-            <CalcId>101354</CalcId>
-            <CalcId>101355</CalcId>
-            <CalcId>101356</CalcId>
-            <CalcId>101357</CalcId>
-            <CalcId>101358</CalcId>
-            <CalcId>101359</CalcId>
-            <CalcId>101360</CalcId>
-            <CalcId>101361</CalcId>
-            <CalcId>101362</CalcId>
-            <CalcId>101363</CalcId>
-            <CalcId>101364</CalcId>
-            <CalcId>101365</CalcId>
-            <CalcId>101366</CalcId>
-            <CalcId>101367</CalcId>
+            <CalcId>100337</CalcId>
+            <CalcId>100338</CalcId>
+            <CalcId>100339</CalcId>
+            <CalcId>100340</CalcId>
+            <CalcId>100341</CalcId>
+            <CalcId>100342</CalcId>
+            <CalcId>100343</CalcId>
+            <CalcId>100344</CalcId>
+            <CalcId>100345</CalcId>
+            <CalcId>100346</CalcId>
+            <CalcId>100347</CalcId>
+            <CalcId>100348</CalcId>
+            <CalcId>100349</CalcId>
+            <CalcId>100350</CalcId>
+            <CalcId>100351</CalcId>
+            <CalcId>100352</CalcId>
+            <CalcId>100353</CalcId>
+            <CalcId>100354</CalcId>
+            <CalcId>100355</CalcId>
+            <CalcId>100356</CalcId>
+            <CalcId>100357</CalcId>
+            <CalcId>100358</CalcId>
             <Msg>[Növekedés/Növekedés] Ha a Jogcímkód F3110, F3120, F3130, akkor a szállító nevét és címét kötelező kitölteni!   (Hibakód=&lt;M028&gt;)</Msg>
         </Message>
         <Message id="29" msgLevel="fatalerror">
-            <CalcId>101368</CalcId>
-            <CalcId>101369</CalcId>
-            <CalcId>101370</CalcId>
-            <CalcId>101371</CalcId>
-            <CalcId>101372</CalcId>
-            <CalcId>101373</CalcId>
-            <CalcId>101374</CalcId>
-            <CalcId>101375</CalcId>
-            <CalcId>101376</CalcId>
-            <CalcId>101377</CalcId>
-            <CalcId>101378</CalcId>
-            <CalcId>101379</CalcId>
-            <CalcId>101380</CalcId>
-            <CalcId>101381</CalcId>
-            <CalcId>101382</CalcId>
-            <CalcId>101383</CalcId>
-            <CalcId>101384</CalcId>
-            <CalcId>101385</CalcId>
-            <CalcId>101386</CalcId>
-            <CalcId>101387</CalcId>
-            <CalcId>101388</CalcId>
-            <CalcId>101389</CalcId>
+            <CalcId>100359</CalcId>
+            <CalcId>100360</CalcId>
+            <CalcId>100361</CalcId>
+            <CalcId>100362</CalcId>
+            <CalcId>100363</CalcId>
+            <CalcId>100364</CalcId>
+            <CalcId>100365</CalcId>
+            <CalcId>100366</CalcId>
+            <CalcId>100367</CalcId>
+            <CalcId>100368</CalcId>
+            <CalcId>100369</CalcId>
+            <CalcId>100370</CalcId>
+            <CalcId>100371</CalcId>
+            <CalcId>100372</CalcId>
+            <CalcId>100373</CalcId>
+            <CalcId>100374</CalcId>
+            <CalcId>100375</CalcId>
+            <CalcId>100376</CalcId>
+            <CalcId>100377</CalcId>
+            <CalcId>100378</CalcId>
+            <CalcId>100379</CalcId>
+            <CalcId>100380</CalcId>
             <Msg>[Növekedés/Növekedés] Ha a Jogcímkód nem F3110, F3120, F3130, akkor a  szállító neve és címe nem tölthető!  (Hibakód=&lt;M029&gt;)</Msg>
         </Message>
         <Message id="30" msgLevel="fatalerror">
-            <CalcId>101390</CalcId>
-            <CalcId>101391</CalcId>
-            <CalcId>101392</CalcId>
-            <CalcId>101393</CalcId>
-            <CalcId>101394</CalcId>
-            <CalcId>101395</CalcId>
-            <CalcId>101396</CalcId>
-            <CalcId>101397</CalcId>
-            <CalcId>101398</CalcId>
-            <CalcId>101399</CalcId>
-            <CalcId>101400</CalcId>
-            <CalcId>101401</CalcId>
-            <CalcId>101402</CalcId>
-            <CalcId>101403</CalcId>
-            <CalcId>101404</CalcId>
-            <CalcId>101405</CalcId>
-            <CalcId>101406</CalcId>
-            <CalcId>101407</CalcId>
-            <CalcId>101408</CalcId>
-            <CalcId>101409</CalcId>
-            <CalcId>101410</CalcId>
-            <CalcId>101411</CalcId>
+            <CalcId>100381</CalcId>
+            <CalcId>100382</CalcId>
+            <CalcId>100383</CalcId>
+            <CalcId>100384</CalcId>
+            <CalcId>100385</CalcId>
+            <CalcId>100386</CalcId>
+            <CalcId>100387</CalcId>
+            <CalcId>100388</CalcId>
+            <CalcId>100389</CalcId>
+            <CalcId>100390</CalcId>
+            <CalcId>100391</CalcId>
+            <CalcId>100392</CalcId>
+            <CalcId>100393</CalcId>
+            <CalcId>100394</CalcId>
+            <CalcId>100395</CalcId>
+            <CalcId>100396</CalcId>
+            <CalcId>100397</CalcId>
+            <CalcId>100398</CalcId>
+            <CalcId>100399</CalcId>
+            <CalcId>100400</CalcId>
+            <CalcId>100401</CalcId>
+            <CalcId>100402</CalcId>
             <Msg>[Csökkenés/Csökkenés] Ha a Jogcímkód F4110, F4120, F4130, F4410, F4420, F4500, akkor a Vevő/Átvevő neve nem tölthető!  (Hibakód=&lt;M038&gt;)</Msg>
         </Message>
         <Message id="31" msgLevel="fatalerror">
-            <CalcId>101412</CalcId>
-            <CalcId>101413</CalcId>
-            <CalcId>101414</CalcId>
-            <CalcId>101415</CalcId>
-            <CalcId>101416</CalcId>
-            <CalcId>101417</CalcId>
-            <CalcId>101418</CalcId>
-            <CalcId>101419</CalcId>
-            <CalcId>101420</CalcId>
-            <CalcId>101421</CalcId>
-            <CalcId>101422</CalcId>
-            <CalcId>101423</CalcId>
-            <CalcId>101424</CalcId>
-            <CalcId>101425</CalcId>
-            <CalcId>101426</CalcId>
-            <CalcId>101427</CalcId>
-            <CalcId>101428</CalcId>
-            <CalcId>101429</CalcId>
-            <CalcId>101430</CalcId>
-            <CalcId>101431</CalcId>
-            <CalcId>101432</CalcId>
-            <CalcId>101433</CalcId>
+            <CalcId>100403</CalcId>
+            <CalcId>100404</CalcId>
+            <CalcId>100405</CalcId>
+            <CalcId>100406</CalcId>
+            <CalcId>100407</CalcId>
+            <CalcId>100408</CalcId>
+            <CalcId>100409</CalcId>
+            <CalcId>100410</CalcId>
+            <CalcId>100411</CalcId>
+            <CalcId>100412</CalcId>
+            <CalcId>100413</CalcId>
+            <CalcId>100414</CalcId>
+            <CalcId>100415</CalcId>
+            <CalcId>100416</CalcId>
+            <CalcId>100417</CalcId>
+            <CalcId>100418</CalcId>
+            <CalcId>100419</CalcId>
+            <CalcId>100420</CalcId>
+            <CalcId>100421</CalcId>
+            <CalcId>100422</CalcId>
+            <CalcId>100423</CalcId>
+            <CalcId>100424</CalcId>
             <Msg>[Csökkenés/Csökkenés] Ha a Jogcímkód F4110, F4120, F4130, F4410, F4420, F4500, akkor a Vevő/Átvevő címe nem tölthető!  (Hibakód=&lt;M039&gt;)</Msg>
         </Message>
         <Message id="32" msgLevel="fatalerror">
-            <CalcId>101434</CalcId>
-            <CalcId>101435</CalcId>
-            <CalcId>101436</CalcId>
-            <CalcId>101437</CalcId>
-            <CalcId>101438</CalcId>
-            <CalcId>101439</CalcId>
-            <CalcId>101440</CalcId>
-            <CalcId>101441</CalcId>
-            <CalcId>101442</CalcId>
-            <CalcId>101443</CalcId>
-            <CalcId>101444</CalcId>
-            <CalcId>101445</CalcId>
-            <CalcId>101446</CalcId>
-            <CalcId>101447</CalcId>
-            <CalcId>101448</CalcId>
-            <CalcId>101449</CalcId>
-            <CalcId>101450</CalcId>
-            <CalcId>101451</CalcId>
-            <CalcId>101452</CalcId>
-            <CalcId>101453</CalcId>
-            <CalcId>101454</CalcId>
-            <CalcId>101455</CalcId>
+            <CalcId>100425</CalcId>
+            <CalcId>100426</CalcId>
+            <CalcId>100427</CalcId>
+            <CalcId>100428</CalcId>
+            <CalcId>100429</CalcId>
+            <CalcId>100430</CalcId>
+            <CalcId>100431</CalcId>
+            <CalcId>100432</CalcId>
+            <CalcId>100433</CalcId>
+            <CalcId>100434</CalcId>
+            <CalcId>100435</CalcId>
+            <CalcId>100436</CalcId>
+            <CalcId>100437</CalcId>
+            <CalcId>100438</CalcId>
+            <CalcId>100439</CalcId>
+            <CalcId>100440</CalcId>
+            <CalcId>100441</CalcId>
+            <CalcId>100442</CalcId>
+            <CalcId>100443</CalcId>
+            <CalcId>100444</CalcId>
+            <CalcId>100445</CalcId>
+            <CalcId>100446</CalcId>
             <Msg>[Csökkenés/Csökkenés] Ha a Jogcímkód F4110, F4120, F4130, F4410, F4420, F4500, akkor a Vevő/Átvevő engedélyszáma/nyilvántartási száma nem tölthető!  (Hibakód=&lt;M040&gt;)</Msg>
         </Message>
         <Message id="33" msgLevel="fatalerror">
-            <CalcId>101456</CalcId>
-            <CalcId>101457</CalcId>
-            <CalcId>101458</CalcId>
-            <CalcId>101459</CalcId>
-            <CalcId>101460</CalcId>
-            <CalcId>101461</CalcId>
-            <CalcId>101462</CalcId>
-            <CalcId>101463</CalcId>
-            <CalcId>101464</CalcId>
-            <CalcId>101465</CalcId>
-            <CalcId>101466</CalcId>
-            <CalcId>101467</CalcId>
-            <CalcId>101468</CalcId>
-            <CalcId>101469</CalcId>
-            <CalcId>101470</CalcId>
-            <CalcId>101471</CalcId>
-            <CalcId>101472</CalcId>
-            <CalcId>101473</CalcId>
-            <CalcId>101474</CalcId>
-            <CalcId>101475</CalcId>
-            <CalcId>101476</CalcId>
-            <CalcId>101477</CalcId>
+            <CalcId>100447</CalcId>
+            <CalcId>100448</CalcId>
+            <CalcId>100449</CalcId>
+            <CalcId>100450</CalcId>
+            <CalcId>100451</CalcId>
+            <CalcId>100452</CalcId>
+            <CalcId>100453</CalcId>
+            <CalcId>100454</CalcId>
+            <CalcId>100455</CalcId>
+            <CalcId>100456</CalcId>
+            <CalcId>100457</CalcId>
+            <CalcId>100458</CalcId>
+            <CalcId>100459</CalcId>
+            <CalcId>100460</CalcId>
+            <CalcId>100461</CalcId>
+            <CalcId>100462</CalcId>
+            <CalcId>100463</CalcId>
+            <CalcId>100464</CalcId>
+            <CalcId>100465</CalcId>
+            <CalcId>100466</CalcId>
+            <CalcId>100467</CalcId>
+            <CalcId>100468</CalcId>
             <Msg>[Csökkenés/Csökkenés] Ha a Jogcímkód nem F4110,F4120,F4130,F4300,F4410,F4420,F4500, akkor a Vevő/Átvevő nevét kötelező kitölteni!  (Hibakód=&lt;M041&gt;)</Msg>
         </Message>
         <Message id="34" msgLevel="fatalerror">
-            <CalcId>101478</CalcId>
-            <CalcId>101479</CalcId>
-            <CalcId>101480</CalcId>
-            <CalcId>101481</CalcId>
-            <CalcId>101482</CalcId>
-            <CalcId>101483</CalcId>
-            <CalcId>101484</CalcId>
-            <CalcId>101485</CalcId>
-            <CalcId>101486</CalcId>
-            <CalcId>101487</CalcId>
-            <CalcId>101488</CalcId>
-            <CalcId>101489</CalcId>
-            <CalcId>101490</CalcId>
-            <CalcId>101491</CalcId>
-            <CalcId>101492</CalcId>
-            <CalcId>101493</CalcId>
-            <CalcId>101494</CalcId>
-            <CalcId>101495</CalcId>
-            <CalcId>101496</CalcId>
-            <CalcId>101497</CalcId>
-            <CalcId>101498</CalcId>
-            <CalcId>101499</CalcId>
+            <CalcId>100469</CalcId>
+            <CalcId>100470</CalcId>
+            <CalcId>100471</CalcId>
+            <CalcId>100472</CalcId>
+            <CalcId>100473</CalcId>
+            <CalcId>100474</CalcId>
+            <CalcId>100475</CalcId>
+            <CalcId>100476</CalcId>
+            <CalcId>100477</CalcId>
+            <CalcId>100478</CalcId>
+            <CalcId>100479</CalcId>
+            <CalcId>100480</CalcId>
+            <CalcId>100481</CalcId>
+            <CalcId>100482</CalcId>
+            <CalcId>100483</CalcId>
+            <CalcId>100484</CalcId>
+            <CalcId>100485</CalcId>
+            <CalcId>100486</CalcId>
+            <CalcId>100487</CalcId>
+            <CalcId>100488</CalcId>
+            <CalcId>100489</CalcId>
+            <CalcId>100490</CalcId>
             <Msg>[Csökkenés/Csökkenés] Ha a Jogcímkód nem F4110,F4120,F4130,F4300,F4410,F4420,F4500, akkor a Vevő/Átvevő címét kötelező kitölteni!  (Hibakód=&lt;M042&gt;)</Msg>
         </Message>
         <Message id="35" msgLevel="fatalerror">
-            <CalcId>101500</CalcId>
-            <CalcId>101501</CalcId>
-            <CalcId>101502</CalcId>
-            <CalcId>101503</CalcId>
-            <CalcId>101504</CalcId>
-            <CalcId>101505</CalcId>
-            <CalcId>101506</CalcId>
-            <CalcId>101507</CalcId>
-            <CalcId>101508</CalcId>
-            <CalcId>101509</CalcId>
-            <CalcId>101510</CalcId>
-            <CalcId>101511</CalcId>
-            <CalcId>101512</CalcId>
-            <CalcId>101513</CalcId>
-            <CalcId>101514</CalcId>
-            <CalcId>101515</CalcId>
-            <CalcId>101516</CalcId>
-            <CalcId>101517</CalcId>
-            <CalcId>101518</CalcId>
-            <CalcId>101519</CalcId>
-            <CalcId>101520</CalcId>
-            <CalcId>101521</CalcId>
+            <CalcId>100491</CalcId>
+            <CalcId>100492</CalcId>
+            <CalcId>100493</CalcId>
+            <CalcId>100494</CalcId>
+            <CalcId>100495</CalcId>
+            <CalcId>100496</CalcId>
+            <CalcId>100497</CalcId>
+            <CalcId>100498</CalcId>
+            <CalcId>100499</CalcId>
+            <CalcId>100500</CalcId>
+            <CalcId>100501</CalcId>
+            <CalcId>100502</CalcId>
+            <CalcId>100503</CalcId>
+            <CalcId>100504</CalcId>
+            <CalcId>100505</CalcId>
+            <CalcId>100506</CalcId>
+            <CalcId>100507</CalcId>
+            <CalcId>100508</CalcId>
+            <CalcId>100509</CalcId>
+            <CalcId>100510</CalcId>
+            <CalcId>100511</CalcId>
+            <CalcId>100512</CalcId>
             <Msg>[Csökkenés/Csökkenés] Ha a Jogcímkód F4211,F4221,F4222,F4223,F4231,F4241,F4242,F4243,F4251, akkor a Vevő/Átvevő engedélyszámát/nyilvántartási számát kötelező kitölteni!  (Hibakód=&lt;M043&gt;)</Msg>
         </Message>
         <Message id="36" msgLevel="fatalerror">
-            <CalcId>101522</CalcId>
-            <CalcId>101523</CalcId>
-            <CalcId>101524</CalcId>
-            <CalcId>101525</CalcId>
-            <CalcId>101526</CalcId>
-            <CalcId>101527</CalcId>
-            <CalcId>101528</CalcId>
-            <CalcId>101529</CalcId>
-            <CalcId>101530</CalcId>
-            <CalcId>101531</CalcId>
-            <CalcId>101532</CalcId>
-            <CalcId>101533</CalcId>
-            <CalcId>101534</CalcId>
-            <CalcId>101535</CalcId>
-            <CalcId>101536</CalcId>
-            <CalcId>101537</CalcId>
-            <CalcId>101538</CalcId>
-            <CalcId>101539</CalcId>
-            <CalcId>101540</CalcId>
-            <CalcId>101541</CalcId>
-            <CalcId>101542</CalcId>
-            <CalcId>101543</CalcId>
+            <CalcId>100513</CalcId>
+            <CalcId>100514</CalcId>
+            <CalcId>100515</CalcId>
+            <CalcId>100516</CalcId>
+            <CalcId>100517</CalcId>
+            <CalcId>100518</CalcId>
+            <CalcId>100519</CalcId>
+            <CalcId>100520</CalcId>
+            <CalcId>100521</CalcId>
+            <CalcId>100522</CalcId>
+            <CalcId>100523</CalcId>
+            <CalcId>100524</CalcId>
+            <CalcId>100525</CalcId>
+            <CalcId>100526</CalcId>
+            <CalcId>100527</CalcId>
+            <CalcId>100528</CalcId>
+            <CalcId>100529</CalcId>
+            <CalcId>100530</CalcId>
+            <CalcId>100531</CalcId>
+            <CalcId>100532</CalcId>
+            <CalcId>100533</CalcId>
+            <CalcId>100534</CalcId>
             <Msg>[Csökkenés/Csökkenés] Hibás Vevő/Átvevő engedélyszám-formátum!  (Hibakód=&lt;M044&gt;)</Msg>
         </Message>
         <Message id="37" msgLevel="fatalerror">
-            <CalcId>101544</CalcId>
-            <CalcId>101545</CalcId>
-            <CalcId>101546</CalcId>
-            <CalcId>101547</CalcId>
-            <CalcId>101548</CalcId>
-            <CalcId>101549</CalcId>
-            <CalcId>101550</CalcId>
-            <CalcId>101551</CalcId>
-            <CalcId>101552</CalcId>
-            <CalcId>101553</CalcId>
-            <CalcId>101554</CalcId>
-            <CalcId>101555</CalcId>
-            <CalcId>101556</CalcId>
-            <CalcId>101557</CalcId>
-            <CalcId>101558</CalcId>
-            <CalcId>101559</CalcId>
-            <CalcId>101560</CalcId>
-            <CalcId>101561</CalcId>
-            <CalcId>101562</CalcId>
-            <CalcId>101563</CalcId>
-            <CalcId>101564</CalcId>
-            <CalcId>101565</CalcId>
+            <CalcId>100535</CalcId>
+            <CalcId>100536</CalcId>
+            <CalcId>100537</CalcId>
+            <CalcId>100538</CalcId>
+            <CalcId>100539</CalcId>
+            <CalcId>100540</CalcId>
+            <CalcId>100541</CalcId>
+            <CalcId>100542</CalcId>
+            <CalcId>100543</CalcId>
+            <CalcId>100544</CalcId>
+            <CalcId>100545</CalcId>
+            <CalcId>100546</CalcId>
+            <CalcId>100547</CalcId>
+            <CalcId>100548</CalcId>
+            <CalcId>100549</CalcId>
+            <CalcId>100550</CalcId>
+            <CalcId>100551</CalcId>
+            <CalcId>100552</CalcId>
+            <CalcId>100553</CalcId>
+            <CalcId>100554</CalcId>
+            <CalcId>100555</CalcId>
+            <CalcId>100556</CalcId>
             <Msg>[Csökkenés/Csökkenés] Hibás Vevő/Átvevő engedélyszám-formátum!  (Hibakód=&lt;M045&gt;)</Msg>
         </Message>
         <Message id="38" msgLevel="fatalerror">
-            <CalcId>101566</CalcId>
-            <CalcId>101567</CalcId>
-            <CalcId>101568</CalcId>
-            <CalcId>101569</CalcId>
-            <CalcId>101570</CalcId>
-            <CalcId>101571</CalcId>
-            <CalcId>101572</CalcId>
-            <CalcId>101573</CalcId>
-            <CalcId>101574</CalcId>
-            <CalcId>101575</CalcId>
-            <CalcId>101576</CalcId>
-            <CalcId>101577</CalcId>
-            <CalcId>101578</CalcId>
-            <CalcId>101579</CalcId>
-            <CalcId>101580</CalcId>
-            <CalcId>101581</CalcId>
-            <CalcId>101582</CalcId>
-            <CalcId>101583</CalcId>
-            <CalcId>101584</CalcId>
-            <CalcId>101585</CalcId>
-            <CalcId>101586</CalcId>
-            <CalcId>101587</CalcId>
+            <CalcId>100557</CalcId>
+            <CalcId>100558</CalcId>
+            <CalcId>100559</CalcId>
+            <CalcId>100560</CalcId>
+            <CalcId>100561</CalcId>
+            <CalcId>100562</CalcId>
+            <CalcId>100563</CalcId>
+            <CalcId>100564</CalcId>
+            <CalcId>100565</CalcId>
+            <CalcId>100566</CalcId>
+            <CalcId>100567</CalcId>
+            <CalcId>100568</CalcId>
+            <CalcId>100569</CalcId>
+            <CalcId>100570</CalcId>
+            <CalcId>100571</CalcId>
+            <CalcId>100572</CalcId>
+            <CalcId>100573</CalcId>
+            <CalcId>100574</CalcId>
+            <CalcId>100575</CalcId>
+            <CalcId>100576</CalcId>
+            <CalcId>100577</CalcId>
+            <CalcId>100578</CalcId>
             <Msg>[Csökkenés/Csökkenés] Hibás Vevő/Átvevő engedélyszám-formátum!  (Hibakód=&lt;M046&gt;)</Msg>
         </Message>
         <Message id="39" msgLevel="fatalerror">
-            <CalcId>101588</CalcId>
-            <CalcId>101589</CalcId>
-            <CalcId>101590</CalcId>
-            <CalcId>101591</CalcId>
-            <CalcId>101592</CalcId>
-            <CalcId>101593</CalcId>
-            <CalcId>101594</CalcId>
-            <CalcId>101595</CalcId>
-            <CalcId>101596</CalcId>
-            <CalcId>101597</CalcId>
-            <CalcId>101598</CalcId>
-            <CalcId>101599</CalcId>
-            <CalcId>101600</CalcId>
-            <CalcId>101601</CalcId>
-            <CalcId>101602</CalcId>
-            <CalcId>101603</CalcId>
-            <CalcId>101604</CalcId>
-            <CalcId>101605</CalcId>
-            <CalcId>101606</CalcId>
-            <CalcId>101607</CalcId>
-            <CalcId>101608</CalcId>
-            <CalcId>101609</CalcId>
+            <CalcId>100579</CalcId>
+            <CalcId>100580</CalcId>
+            <CalcId>100581</CalcId>
+            <CalcId>100582</CalcId>
+            <CalcId>100583</CalcId>
+            <CalcId>100584</CalcId>
+            <CalcId>100585</CalcId>
+            <CalcId>100586</CalcId>
+            <CalcId>100587</CalcId>
+            <CalcId>100588</CalcId>
+            <CalcId>100589</CalcId>
+            <CalcId>100590</CalcId>
+            <CalcId>100591</CalcId>
+            <CalcId>100592</CalcId>
+            <CalcId>100593</CalcId>
+            <CalcId>100594</CalcId>
+            <CalcId>100595</CalcId>
+            <CalcId>100596</CalcId>
+            <CalcId>100597</CalcId>
+            <CalcId>100598</CalcId>
+            <CalcId>100599</CalcId>
+            <CalcId>100600</CalcId>
             <Msg>[Csökkenés/Csökkenés] Hibás Vevő/Átvevő engedélyszám-formátum!  (Hibakód=&lt;M047&gt;)</Msg>
         </Message>
         <Message id="40" msgLevel="fatalerror">
-            <CalcId>101610</CalcId>
-            <CalcId>101611</CalcId>
-            <CalcId>101612</CalcId>
-            <CalcId>101613</CalcId>
-            <CalcId>101614</CalcId>
-            <CalcId>101615</CalcId>
-            <CalcId>101616</CalcId>
-            <CalcId>101617</CalcId>
-            <CalcId>101618</CalcId>
-            <CalcId>101619</CalcId>
-            <CalcId>101620</CalcId>
-            <CalcId>101621</CalcId>
-            <CalcId>101622</CalcId>
-            <CalcId>101623</CalcId>
-            <CalcId>101624</CalcId>
-            <CalcId>101625</CalcId>
-            <CalcId>101626</CalcId>
-            <CalcId>101627</CalcId>
-            <CalcId>101628</CalcId>
-            <CalcId>101629</CalcId>
-            <CalcId>101630</CalcId>
-            <CalcId>101631</CalcId>
+            <CalcId>100601</CalcId>
+            <CalcId>100602</CalcId>
+            <CalcId>100603</CalcId>
+            <CalcId>100604</CalcId>
+            <CalcId>100605</CalcId>
+            <CalcId>100606</CalcId>
+            <CalcId>100607</CalcId>
+            <CalcId>100608</CalcId>
+            <CalcId>100609</CalcId>
+            <CalcId>100610</CalcId>
+            <CalcId>100611</CalcId>
+            <CalcId>100612</CalcId>
+            <CalcId>100613</CalcId>
+            <CalcId>100614</CalcId>
+            <CalcId>100615</CalcId>
+            <CalcId>100616</CalcId>
+            <CalcId>100617</CalcId>
+            <CalcId>100618</CalcId>
+            <CalcId>100619</CalcId>
+            <CalcId>100620</CalcId>
+            <CalcId>100621</CalcId>
+            <CalcId>100622</CalcId>
             <Msg>[Növekedés/Növekedés] Ha a Jogcímkód F3400, akkor a Kiszerelés típusa csak K (Kiszerelt) lehet!  (Hibakód=&lt;M030&gt;)</Msg>
         </Message>
         <Message id="41" msgLevel="fatalerror">
-            <CalcId>101632</CalcId>
-            <CalcId>101633</CalcId>
-            <CalcId>101634</CalcId>
-            <CalcId>101635</CalcId>
-            <CalcId>101636</CalcId>
-            <CalcId>101637</CalcId>
-            <CalcId>101638</CalcId>
-            <CalcId>101639</CalcId>
-            <CalcId>101640</CalcId>
-            <CalcId>101641</CalcId>
-            <CalcId>101642</CalcId>
-            <CalcId>101643</CalcId>
-            <CalcId>101644</CalcId>
-            <CalcId>101645</CalcId>
-            <CalcId>101646</CalcId>
-            <CalcId>101647</CalcId>
-            <CalcId>101648</CalcId>
-            <CalcId>101649</CalcId>
-            <CalcId>101650</CalcId>
-            <CalcId>101651</CalcId>
-            <CalcId>101652</CalcId>
-            <CalcId>101653</CalcId>
+            <CalcId>100623</CalcId>
+            <CalcId>100624</CalcId>
+            <CalcId>100625</CalcId>
+            <CalcId>100626</CalcId>
+            <CalcId>100627</CalcId>
+            <CalcId>100628</CalcId>
+            <CalcId>100629</CalcId>
+            <CalcId>100630</CalcId>
+            <CalcId>100631</CalcId>
+            <CalcId>100632</CalcId>
+            <CalcId>100633</CalcId>
+            <CalcId>100634</CalcId>
+            <CalcId>100635</CalcId>
+            <CalcId>100636</CalcId>
+            <CalcId>100637</CalcId>
+            <CalcId>100638</CalcId>
+            <CalcId>100639</CalcId>
+            <CalcId>100640</CalcId>
+            <CalcId>100641</CalcId>
+            <CalcId>100642</CalcId>
+            <CalcId>100643</CalcId>
+            <CalcId>100644</CalcId>
             <Msg>[Éves elszámolás adatai/Éves elszámolás adatai] Hiányosan kitöltött sor!  (Hibakód=&lt;M055&gt;)</Msg>
         </Message>
         <Message id="42" msgLevel="fatalerror">
-            <CalcId>101654</CalcId>
-            <CalcId>101655</CalcId>
-            <CalcId>101656</CalcId>
-            <CalcId>101657</CalcId>
-            <CalcId>101658</CalcId>
-            <CalcId>101659</CalcId>
-            <CalcId>101660</CalcId>
-            <CalcId>101661</CalcId>
-            <CalcId>101662</CalcId>
-            <CalcId>101663</CalcId>
-            <CalcId>101664</CalcId>
-            <CalcId>101665</CalcId>
-            <CalcId>101666</CalcId>
-            <CalcId>101667</CalcId>
-            <CalcId>101668</CalcId>
-            <CalcId>101669</CalcId>
-            <CalcId>101670</CalcId>
-            <CalcId>101671</CalcId>
-            <CalcId>101672</CalcId>
-            <CalcId>101673</CalcId>
-            <CalcId>101674</CalcId>
-            <CalcId>101675</CalcId>
+            <CalcId>100645</CalcId>
+            <CalcId>100646</CalcId>
+            <CalcId>100647</CalcId>
+            <CalcId>100648</CalcId>
+            <CalcId>100649</CalcId>
+            <CalcId>100650</CalcId>
+            <CalcId>100651</CalcId>
+            <CalcId>100652</CalcId>
+            <CalcId>100653</CalcId>
+            <CalcId>100654</CalcId>
+            <CalcId>100655</CalcId>
+            <CalcId>100656</CalcId>
+            <CalcId>100657</CalcId>
+            <CalcId>100658</CalcId>
+            <CalcId>100659</CalcId>
+            <CalcId>100660</CalcId>
+            <CalcId>100661</CalcId>
+            <CalcId>100662</CalcId>
+            <CalcId>100663</CalcId>
+            <CalcId>100664</CalcId>
+            <CalcId>100665</CalcId>
+            <CalcId>100666</CalcId>
             <Msg>[Éves elszámolás adatai/Éves elszámolás adatai] Kiszerelt terméknél a kiszerelési egység megadása kötelező!  (Hibakód=&lt;M056&gt;)</Msg>
         </Message>
         <Message id="43" msgLevel="fatalerror">
-            <CalcId>101676</CalcId>
-            <CalcId>101677</CalcId>
-            <CalcId>101678</CalcId>
-            <CalcId>101679</CalcId>
-            <CalcId>101680</CalcId>
-            <CalcId>101681</CalcId>
-            <CalcId>101682</CalcId>
-            <CalcId>101683</CalcId>
-            <CalcId>101684</CalcId>
-            <CalcId>101685</CalcId>
-            <CalcId>101686</CalcId>
-            <CalcId>101687</CalcId>
-            <CalcId>101688</CalcId>
-            <CalcId>101689</CalcId>
-            <CalcId>101690</CalcId>
-            <CalcId>101691</CalcId>
-            <CalcId>101692</CalcId>
-            <CalcId>101693</CalcId>
-            <CalcId>101694</CalcId>
-            <CalcId>101695</CalcId>
-            <CalcId>101696</CalcId>
-            <CalcId>101697</CalcId>
+            <CalcId>100667</CalcId>
+            <CalcId>100668</CalcId>
+            <CalcId>100669</CalcId>
+            <CalcId>100670</CalcId>
+            <CalcId>100671</CalcId>
+            <CalcId>100672</CalcId>
+            <CalcId>100673</CalcId>
+            <CalcId>100674</CalcId>
+            <CalcId>100675</CalcId>
+            <CalcId>100676</CalcId>
+            <CalcId>100677</CalcId>
+            <CalcId>100678</CalcId>
+            <CalcId>100679</CalcId>
+            <CalcId>100680</CalcId>
+            <CalcId>100681</CalcId>
+            <CalcId>100682</CalcId>
+            <CalcId>100683</CalcId>
+            <CalcId>100684</CalcId>
+            <CalcId>100685</CalcId>
+            <CalcId>100686</CalcId>
+            <CalcId>100687</CalcId>
+            <CalcId>100688</CalcId>
             <Msg>[Éves elszámolás adatai/Éves elszámolás adatai] Lédig terméknél a Kiszerelési egység nem tölthető!  (Hibakód=&lt;M057&gt;)</Msg>
         </Message>
         <Message id="44" msgLevel="fatalerror">
-            <CalcId>101698</CalcId>
-            <CalcId>101699</CalcId>
-            <CalcId>101700</CalcId>
-            <CalcId>101701</CalcId>
-            <CalcId>101702</CalcId>
-            <CalcId>101703</CalcId>
-            <CalcId>101704</CalcId>
-            <CalcId>101705</CalcId>
-            <CalcId>101706</CalcId>
-            <CalcId>101707</CalcId>
-            <CalcId>101708</CalcId>
-            <CalcId>101709</CalcId>
-            <CalcId>101710</CalcId>
-            <CalcId>101711</CalcId>
-            <CalcId>101712</CalcId>
-            <CalcId>101713</CalcId>
-            <CalcId>101714</CalcId>
-            <CalcId>101715</CalcId>
-            <CalcId>101716</CalcId>
-            <CalcId>101717</CalcId>
-            <CalcId>101718</CalcId>
-            <CalcId>101719</CalcId>
+            <CalcId>100689</CalcId>
+            <CalcId>100690</CalcId>
+            <CalcId>100691</CalcId>
+            <CalcId>100692</CalcId>
+            <CalcId>100693</CalcId>
+            <CalcId>100694</CalcId>
+            <CalcId>100695</CalcId>
+            <CalcId>100696</CalcId>
+            <CalcId>100697</CalcId>
+            <CalcId>100698</CalcId>
+            <CalcId>100699</CalcId>
+            <CalcId>100700</CalcId>
+            <CalcId>100701</CalcId>
+            <CalcId>100702</CalcId>
+            <CalcId>100703</CalcId>
+            <CalcId>100704</CalcId>
+            <CalcId>100705</CalcId>
+            <CalcId>100706</CalcId>
+            <CalcId>100707</CalcId>
+            <CalcId>100708</CalcId>
+            <CalcId>100709</CalcId>
+            <CalcId>100710</CalcId>
             <Msg>[Éves elszámolás adatai/Éves elszámolás adatai] Zárókészlet nem lehet negatív!  (Hibakód=&lt;M058&gt;)</Msg>
         </Message>
         <Message id="45" msgLevel="fatalerror">
-            <CalcId>101720</CalcId>
+            <CalcId>147</CalcId>
             <Msg>[Azonosító adatok/Bejelentés-azonosítás] Hibás az engedélyszám formátuma!  (Hibakód=&lt;M011&gt;)</Msg>
         </Message>
         <Message id="46" msgLevel="fatalerror">
-            <CalcId>101721</CalcId>
+            <CalcId>149</CalcId>
             <Msg>[Azonosító adatok/Bejelentés-azonosítás] Az engedélyszám rovatban 2018.12.31. időszakot követően adóraktári engedélyszám és felhasználói engedélyszám adható meg havi adatszolgáltatásnál!  (Hibakód=&lt;M012&gt;)</Msg>
         </Message>
         <Message id="47" msgLevel="error">
-            <CalcId>101722</CalcId>
-            <CalcId>100002</CalcId>
-            <CalcId>100003</CalcId>
+            <CalcId>100711</CalcId>
+            <CalcId>100712</CalcId>
+            <CalcId>100713</CalcId>
             <Msg>[Nyomtatvány] Verziokontroll=1</Msg>
         </Message>
-        <Message id="48" msgLevel="warning">
-            <CalcId>124</CalcId>
-            <CalcId>125</CalcId>
-            <CalcId>126</CalcId>
-            <CalcId>127</CalcId>
-            <CalcId>128</CalcId>
-            <Msg>(Hibakód=&lt;m006&gt;)</Msg>
-        </Message>
-        <Message id="49" msgLevel="fatalerror">
+        <Message id="48" msgLevel="fatalerror">
             <CalcId>37</CalcId>
             <Msg>[Azonosító adatok/Bejelentés-azonosítás] Az Engedélyes adószáma hibás!  (Hibakód=&lt;M013&gt;)</Msg>
         </Message>
-        <Message id="50" msgLevel="error">
+        <Message id="49" msgLevel="error">
             <CalcId>17</CalcId>
             <Msg>[Főlap] Hibás dátum! (Hibakód=&lt;17/&gt;)</Msg>
         </Message>
-        <Message id="51" msgLevel="error">
+        <Message id="50" msgLevel="error">
             <CalcId>18</CalcId>
             <Msg>[Főlap] Hibás dátum! (Hibakód=&lt;18/&gt;)</Msg>
         </Message>
-        <Message id="52" msgLevel="fatalerror">
+        <Message id="51" msgLevel="fatalerror">
             <CalcId>49</CalcId>
             <Msg>[Főlap] A Főlap (D) blokkjában a Bejelentő azonosító hibás! (Hibakód=&lt;1086637/M014&gt;)</Msg>
         </Message>
-        <Message id="53" msgLevel="fatalerror">
+        <Message id="52" msgLevel="fatalerror">
             <CalcId>135</CalcId>
             <CalcId>135</CalcId>
             <CalcId>135</CalcId>
@@ -10801,7 +10798,7 @@
             <CalcId>135</CalcId>
             <Msg>[Nyitókészlet/Nyitókészlet] Hibás a KN-kód formátuma!  (Hibakód=&lt;M023&gt;)</Msg>
         </Message>
-        <Message id="54" msgLevel="fatalerror">
+        <Message id="53" msgLevel="fatalerror">
             <CalcId>136</CalcId>
             <CalcId>136</CalcId>
             <CalcId>136</CalcId>
@@ -10826,7 +10823,7 @@
             <CalcId>136</CalcId>
             <Msg>[Növekedés/Növekedés] Hibás a KN-kód formátuma!  (Hibakód=&lt;M031&gt;)</Msg>
         </Message>
-        <Message id="55" msgLevel="error">
+        <Message id="54" msgLevel="error">
             <CalcId>151</CalcId>
             <CalcId>151</CalcId>
             <CalcId>151</CalcId>
@@ -10851,7 +10848,7 @@
             <CalcId>151</CalcId>
             <Msg>feltételes_értéklista2 ( false , 1 , "1,2" , ha ( ADATSZOLG=1 and IKTATO.BTOL&gt;=20250701 , mátrix_szűrés ( "NAV_J43_jogcim_mod" , "=" , 4 , "tartalmaz" , "módosul" , true ) , mátrix_szűrés ( "NAV_J43_jogcim_mod" , "=" ) ) , "03_jogcim_01" + string ( sor ( self ) ) , [03]_B ) (Hibakód=&lt;151/&gt;)</Msg>
         </Message>
-        <Message id="56" msgLevel="fatalerror">
+        <Message id="55" msgLevel="fatalerror">
             <CalcId>137</CalcId>
             <CalcId>137</CalcId>
             <CalcId>137</CalcId>
@@ -10876,7 +10873,7 @@
             <CalcId>137</CalcId>
             <Msg>[Csökkenés/Csökkenés] Hibás a KN-kód formátuma!  (Hibakód=&lt;M048&gt;)</Msg>
         </Message>
-        <Message id="57" msgLevel="fatalerror">
+        <Message id="56" msgLevel="fatalerror">
             <CalcId>138</CalcId>
             <CalcId>138</CalcId>
             <CalcId>138</CalcId>
@@ -10913,7 +10910,7 @@
             <CalcId>138</CalcId>
             <Msg>[Zárókészlet/Zárókészlet] Hibás a KN-kód formátuma!  (Hibakód=&lt;M053&gt;)</Msg>
         </Message>
-        <Message id="58" msgLevel="fatalerror">
+        <Message id="57" msgLevel="fatalerror">
             <CalcId>139</CalcId>
             <CalcId>139</CalcId>
             <CalcId>139</CalcId>
@@ -10938,18 +10935,18 @@
             <CalcId>139</CalcId>
             <Msg>[Éves elszámolás adatai/Éves elszámolás adatai] Hibás a KN-kód formátuma!  (Hibakód=&lt;M059&gt;)</Msg>
         </Message>
-        <Message id="59" msgLevel="error">
-            <CalcId>100012</CalcId>
-            <CalcId>100011</CalcId>
-            <CalcId>100014</CalcId>
-            <CalcId>100006</CalcId>
-            <CalcId>100007</CalcId>
-            <CalcId>100008</CalcId>
-            <CalcId>100009</CalcId>
-            <CalcId>100010</CalcId>
-            <CalcId>100004</CalcId>
-            <CalcId>100005</CalcId>
-            <CalcId>100013</CalcId>
+        <Message id="58" msgLevel="error">
+            <CalcId>100722</CalcId>
+            <CalcId>100721</CalcId>
+            <CalcId>100724</CalcId>
+            <CalcId>100716</CalcId>
+            <CalcId>100717</CalcId>
+            <CalcId>100718</CalcId>
+            <CalcId>100719</CalcId>
+            <CalcId>100720</CalcId>
+            <CalcId>100714</CalcId>
+            <CalcId>100715</CalcId>
+            <CalcId>100723</CalcId>
             <Msg>A mező kötelezően kitöltendő! (Hibakód=&lt;m001&gt;)</Msg>
         </Message>
         <SearchFieldGroupId>120165</SearchFieldGroupId>
